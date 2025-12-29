@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>KeySwitchWidget</AssemblyName>
+  </PropertyGroup>
+
+  <!-- 프로젝트 폴더 하위의 IconGen 소스/산출물이 본 프로젝트에 "자동 포함"되는 것을 방지 -->
+  <ItemGroup>
+    <Compile Remove="IconGen\**\*.cs" />
+    <EmbeddedResource Remove="IconGen\**\*" />
+    <Content Remove="IconGen\**\*" />
+    <None Remove="IconGen\**\*" />
+  </ItemGroup>
+
+  <!-- EXE(파일) 아이콘: Resources\app.ico 파일을 추가하면 자동 적용 -->
+  <PropertyGroup Condition="Exists('Resources\\app.ico')">
+    <ApplicationIcon>Resources\app.ico</ApplicationIcon>
+  </PropertyGroup>
+</Project>
+
+

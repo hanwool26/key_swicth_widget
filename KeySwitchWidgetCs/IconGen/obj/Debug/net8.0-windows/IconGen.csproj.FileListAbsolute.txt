@@ -1,0 +1,14 @@
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.GeneratedMSBuildEditorConfig.editorconfig
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.AssemblyInfoInputs.cache
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.AssemblyInfo.cs
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.csproj.CoreCompileInputs.cache
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\bin\Debug\net8.0-windows\IconGen.exe
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\bin\Debug\net8.0-windows\IconGen.deps.json
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\bin\Debug\net8.0-windows\IconGen.runtimeconfig.json
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\bin\Debug\net8.0-windows\IconGen.dll
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\bin\Debug\net8.0-windows\IconGen.pdb
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.dll
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\refint\IconGen.dll
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.pdb
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\IconGen.genruntimeconfig.cache
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0-windows\ref\IconGen.dll

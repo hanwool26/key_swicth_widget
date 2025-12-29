@@ -1,0 +1,4 @@
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0\IconGen.GeneratedMSBuildEditorConfig.editorconfig
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0\IconGen.AssemblyInfoInputs.cache
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0\IconGen.AssemblyInfo.cs
+D:\My_Folder\1. 업무\utils\key_switch_widget\KeySwitchWidgetCs\IconGen\obj\Debug\net8.0\IconGen.csproj.CoreCompileInputs.cache
